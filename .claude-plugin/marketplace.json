@@ -1,11 +1,11 @@
 {
-  "name": "twtai-skill-fis",
+  "name": "twtai",
   "owner": {
-    "name": "Asif"
+    "name": "Aman Talwar"
   },
   "metadata": {
     "description": "Reference marketplace for the AI-Powered Documentation Mastery program — documentation skills, an agent, hooks, MCP servers, and a Markdown language server.",
-    "version": "1.0.0"
+    "version": "1.3.0"
   },
   "plugins": [
     {
